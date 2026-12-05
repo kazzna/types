@@ -1,6 +1,6 @@
 services:
   development:
-    image: sbtscala/scala-sbt:eclipse-temurin-alpine-21.0.13_9_1.13.1_3.9.0@sha256:0867cda247762277f3a13a8b23c53df42a932d36b6a5abb08ade4e16818ac2f1
+    image: sbtscala/scala-sbt:eclipse-temurin-alpine-21.0.13_9_1.13.1_3.9.0@sha256:9811b78825e9ca37c25e843d426462df4fe5801609c2c42a8594972404a1a920
     volumes:
       - type: bind
         source: .
